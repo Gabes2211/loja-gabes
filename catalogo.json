@@ -1,8 +1,31 @@
 {
   "jogos": [
-    { "nome": "Sobreviventes Low Poly", "pacote": "com.sobreviventes.lowpoly", "descricao": "Sobrevivência contra zumbis em mundo aberto.", "base": "https://raw.githubusercontent.com/Gabes2211/sobreviventes-atualizacao/main/" },
-    { "nome": "Vale Novo", "pacote": "com.valenovo.cidade", "descricao": "Construa e cuide da sua cidade.", "base": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/vale-novo/" },
-    { "nome": "Elyndor 3D", "pacote": "com.gabes.elyndor3d", "descricao": "Aventura de fantasia em 3D.", "base": "https://raw.githubusercontent.com/Gabes2211/elyndor-atualizacao/main/" },
-    { "nome": "Lojinha do Gabes", "pacote": "com.gabes.lojinha", "descricao": "Esta loja.", "base": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/loja/" }
+    {
+      "nome": "Sobreviventes Low Poly",
+      "pacote": "com.sobreviventes.lowpoly",
+      "descricao": "Sobrevivência contra zumbis em mundo aberto.",
+      "base": "https://raw.githubusercontent.com/Gabes2211/sobreviventes-atualizacao/main/",
+      "capa": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/capas/sobreviventes.jpg"
+    },
+    {
+      "nome": "Vale Novo",
+      "pacote": "com.valenovo.cidade",
+      "descricao": "Construa e cuide da sua cidade.",
+      "base": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/vale-novo/",
+      "capa": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/capas/vale-novo.jpg"
+    },
+    {
+      "nome": "Elyndor 3D",
+      "pacote": "com.gabes.elyndor3d",
+      "descricao": "Aventura de fantasia em 3D.",
+      "base": "https://raw.githubusercontent.com/Gabes2211/elyndor-atualizacao/main/",
+      "capa": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/capas/elyndor.jpg"
+    },
+    {
+      "nome": "Lojinha do Gabes",
+      "pacote": "com.gabes.lojinha",
+      "descricao": "Esta loja.",
+      "base": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/loja/"
+    }
   ]
 }
