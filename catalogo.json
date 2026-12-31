@@ -65,6 +65,17 @@
       ]
     },
     {
+      "nome": "Projecraft Lite",
+      "pacote": "br.projecraft.lite",
+      "descricao": "Blocos, craft e exploração. Controle, teclado ou toque.",
+      "base": "https://raw.githubusercontent.com/Gabes2211/projecraft-atualizacao/main/",
+      "capa": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/capas/projecraft.jpg",
+      "categorias": [
+        "Projetor",
+        "Mobile"
+      ]
+    },
+    {
       "nome": "Lojinha do Gabes",
       "pacote": "com.gabes.lojinha",
       "descricao": "Esta loja.",
