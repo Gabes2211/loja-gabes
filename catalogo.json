@@ -36,6 +36,17 @@
       "capa": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/capas/linha-de-fogo.jpg"
     },
     {
+      "nome": "Ferro e Poeira",
+      "pacote": "com.gabes.ferroepoeira",
+      "descricao": "Faroeste em 3D com cavalo, tiroteios e duelos. Controle ou toque.",
+      "base": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/ferro-e-poeira/",
+      "capa": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/capas/ferro-e-poeira.jpg",
+      "categorias": [
+        "Projetor",
+        "Mobile"
+      ]
+    },
+    {
       "nome": "Lojinha do Gabes",
       "pacote": "com.gabes.lojinha",
       "descricao": "Esta loja.",
