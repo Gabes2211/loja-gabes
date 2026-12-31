@@ -29,6 +29,13 @@
       "capa": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/capas/horizonte-turbo.jpg"
     },
     {
+      "nome": "Linha de Fogo",
+      "pacote": "com.gabes.linhadefogo",
+      "descricao": "Tiro tático 5 contra 5 em low poly. Use um controle.",
+      "base": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/linha-de-fogo/",
+      "capa": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/capas/linha-de-fogo.jpg"
+    },
+    {
       "nome": "Lojinha do Gabes",
       "pacote": "com.gabes.lojinha",
       "descricao": "Esta loja.",
