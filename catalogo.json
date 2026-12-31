@@ -5,35 +5,53 @@
       "pacote": "com.sobreviventes.lowpoly",
       "descricao": "Sobrevivência contra zumbis em mundo aberto.",
       "base": "https://raw.githubusercontent.com/Gabes2211/sobreviventes-atualizacao/main/",
-      "capa": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/capas/sobreviventes.jpg"
+      "capa": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/capas/sobreviventes.jpg",
+      "categorias": [
+        "Projetor",
+        "Mobile"
+      ]
     },
     {
       "nome": "Vale Novo",
       "pacote": "com.valenovo.cidade",
       "descricao": "Construa e cuide da sua cidade.",
       "base": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/vale-novo/",
-      "capa": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/capas/vale-novo.jpg"
+      "capa": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/capas/vale-novo.jpg",
+      "categorias": [
+        "Mobile"
+      ]
     },
     {
       "nome": "Elyndor 3D",
       "pacote": "com.gabes.elyndor3d",
       "descricao": "Aventura de fantasia em 3D.",
       "base": "https://raw.githubusercontent.com/Gabes2211/elyndor-atualizacao/main/",
-      "capa": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/capas/elyndor.jpg"
+      "capa": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/capas/elyndor.jpg",
+      "categorias": [
+        "Mobile"
+      ]
     },
     {
       "nome": "Horizonte Turbo",
       "pacote": "com.horizonte.turbo",
       "descricao": "Corrida arcade em 3D com drift e nitro.",
       "base": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/horizonte-turbo/",
-      "capa": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/capas/horizonte-turbo.jpg"
+      "capa": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/capas/horizonte-turbo.jpg",
+      "categorias": [
+        "Projetor",
+        "Mobile"
+      ]
     },
     {
       "nome": "Linha de Fogo",
       "pacote": "com.gabes.linhadefogo",
       "descricao": "Tiro tático 5 contra 5 em low poly. Use um controle.",
       "base": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/linha-de-fogo/",
-      "capa": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/capas/linha-de-fogo.jpg"
+      "capa": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/capas/linha-de-fogo.jpg",
+      "categorias": [
+        "Projetor",
+        "Mobile"
+      ]
     },
     {
       "nome": "Ferro e Poeira",
