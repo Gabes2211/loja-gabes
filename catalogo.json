@@ -22,6 +22,13 @@
       "capa": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/capas/elyndor.jpg"
     },
     {
+      "nome": "Horizonte Turbo",
+      "pacote": "com.horizonte.turbo",
+      "descricao": "Corrida arcade em 3D com drift e nitro.",
+      "base": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/horizonte-turbo/",
+      "capa": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/capas/horizonte-turbo.jpg"
+    },
+    {
       "nome": "Lojinha do Gabes",
       "pacote": "com.gabes.lojinha",
       "descricao": "Esta loja.",
