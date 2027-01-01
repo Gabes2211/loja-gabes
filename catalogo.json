@@ -33,7 +33,7 @@
     },
     {
       "nome": "Elyndor Remake",
-      "pacote": "com.gabes.elyndorremake",
+      "pacote": "com.elyndor.remake",
       "descricao": "Elyndor refeito em estilo anime, para celulares bons. Em construção.",
       "base": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/elyndor-remake/",
       "capa": "https://raw.githubusercontent.com/Gabes2211/loja-gabes/main/capas/elyndor-remake.jpg",
